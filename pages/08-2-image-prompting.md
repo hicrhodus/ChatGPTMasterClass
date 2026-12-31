@@ -228,3 +228,9 @@ AI가 만든 이미지라고 해서 저작권과 상표 문제가 자동으로 �
 ## 14. 영상으로 학습하기
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/ifh95SRx-o8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## 15. 다음 학습: 엑셀로 이어 가기
+
+여기까지 오셨다면 ChatGPT 마스터 클래스의 모든 과정을 마치셨습니다.
+
+이제 AI 에게 엑셀 업무를 맡겨 보세요. 무엇을 계산할지 판단하고, AI 에게 정확히 지시하고, 결과가 맞는지 검증하는 법은 [엑셀 마스터 클래스: AI 시대의 엑셀 교과서](https://inf.run/tzUBr)에서 이어서 배울 수 있습니다.
